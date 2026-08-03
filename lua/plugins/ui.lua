@@ -1,4 +1,10 @@
 return {
+  -- Smear Cursor
+  { "sphamba/smear-cursor.nvim", opts = {} },
+  {
+    "karb94/neoscroll.nvim",
+    opts = {},
+  },
   -- Material Icons
   { "DaikyXendo/nvim-material-icon", enabled = false },
   {
@@ -8,8 +14,18 @@ return {
         layouts = {
           sidebar = {
             layout = {
-              position = "right",
+              position = "left",
             },
+          },
+        },
+        sources = {
+          explorer = {
+            hidden = true,
+            ignored = true,
+          },
+          files = {
+            hidden = true,
+            ignored = false,
           },
         },
       },

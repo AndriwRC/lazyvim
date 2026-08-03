@@ -22,10 +22,14 @@ return {
   {
     "Mofiqul/dracula.nvim",
     opts = {
+      colors = {
+        nontext = "#70747f",
+      },
       overrides = {
         CursorLine = { bg = "#42444A" },
         SnacksPickerDirectory = { fg = "#BCF4F5" },
       },
+      transparent_bg = true,
     },
   },
   { "oxfist/night-owl.nvim", enabled = false },

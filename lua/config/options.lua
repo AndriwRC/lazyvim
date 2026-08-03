@@ -3,3 +3,5 @@
 -- Add any additional options here
 vim.o.background = "dark"
 vim.opt.wrap = true
+vim.opt.spelllang = { "en_us", "es" }
+-- vim.g.lazyvim_prettier_needs_config = false

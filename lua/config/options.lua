@@ -4,4 +4,5 @@
 vim.o.background = "dark"
 vim.opt.wrap = true
 vim.opt.spelllang = { "en_us", "es" }
+vim.g.autoformat = false
 -- vim.g.lazyvim_prettier_needs_config = false

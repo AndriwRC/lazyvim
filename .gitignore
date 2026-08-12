@@ -6,3 +6,4 @@ debug
 foo.*
 *.log
 data
+prettier-xml/node_modules/

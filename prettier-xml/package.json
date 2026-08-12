@@ -1,0 +1,9 @@
+{
+  "name": "nvim-prettier-xml",
+  "private": true,
+  "description": "Pinned prettier + XML plugin for conform.nvim (see lua/plugins/xml.lua)",
+  "dependencies": {
+    "prettier": "3.9.6",
+    "@prettier/plugin-xml": "3.4.2"
+  }
+}
